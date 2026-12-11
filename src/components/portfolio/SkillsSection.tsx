@@ -2,7 +2,16 @@ import { SectionHeader } from "./SectionHeader";
 import { ScrollReveal } from "./ScrollReveal";
 import { SkillCategory } from "./SkillCategory";
 
-const skillCategories = [
+interface Category {
+  title: string;
+  status: string;
+  skills: string[];
+  summary?: string;
+  wide?: boolean;
+}
+
+const skillCategories: Category[] = [
+  { title: "CRM Expert", status: "core", wide: true, summary: "Built NEXUS, an agent first CRM, end to end and embedded ML deal scoring in Salesforce for 3,000+ users.", skills: ["Agent first CRM", "Customer memory", "Deal and account health", "Pipeline risk", "Churn and expansion signals", "Evidence backed insights", "Approval workflows", "Salesforce"] },
   { title: "Agentic Systems", status: "core", skills: ["Agent architecture", "Tool calling", "Orchestration", "MCP", "Multi agent workflows", "Human in the loop", "Approval gates"] },
   { title: "AI Product Quality", status: "core", skills: ["LLM evaluation", "Fixed eval sets", "Acceptance criteria", "Reliability and latency", "Prompt injection defense", "Observability"] },
   { title: "AI Developer Workflow", status: "active", skills: ["Claude Code", "Claude API", "AI assisted development", "Automated testing"] },
@@ -21,7 +30,7 @@ export function SkillsSection() {
         
         <div className="grid md:grid-cols-2 gap-4">
           {skillCategories.map((category, i) => (
-            <ScrollReveal key={category.title} delay={i * 0.1}>
+            <ScrollReveal key={category.title} delay={i * 0.1} className={category.wide ? "md:col-span-2" : undefined}>
               <div className="widget h-full">
                 <div className="widget-header">
                   <span className="widget-header-title">{category.title}</span>
@@ -31,6 +40,7 @@ export function SkillsSection() {
                   </span>
                 </div>
                 <div className="widget-body">
+                  {category.summary && <p className="mb-4 text-sm leading-relaxed text-muted-foreground">{category.summary}</p>}
                   <div className="flex flex-wrap gap-2">
                     {category.skills.map((skill) => (
                       <span key={skill} className="skill-tag">
