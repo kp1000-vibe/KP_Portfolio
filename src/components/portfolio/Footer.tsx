@@ -7,7 +7,7 @@ export function Footer() {
             <div className="status-dot status-dot--online" />
             <p>© {new Date().getFullYear()} Kunal Patro — system.online</p>
           </div>
-          <p className="text-primary font-medium">Senior Product Manager • Bay Area, CA</p>
+          <p className="text-primary font-medium">Head of Product, CRM • Bay Area, CA</p>
         </div>
       </div>
     </footer>

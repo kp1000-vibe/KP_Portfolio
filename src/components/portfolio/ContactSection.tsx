@@ -18,7 +18,7 @@ export function ContactSection() {
               </div>
               <div className="widget-body text-center py-10">
                 <h2 className="text-display text-3xl md:text-4xl text-foreground mb-6">
-                  Let us talk about Senior and Staff AI PM roles.
+                  Let us talk about product leadership roles.
                 </h2>
                 <p className="text-body text-lg text-muted-foreground mb-10 max-w-xl mx-auto">
                   I'm exploring roles where I can drive company-level product strategy at scale. If you're solving hard problems with exceptional teams, I'd welcome the conversation.

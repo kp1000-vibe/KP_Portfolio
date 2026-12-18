@@ -36,7 +36,7 @@ export function HeroSection() {
             <div className="status-dot status-dot--online" />
             Online
           </div>
-          <span className="sys-label">sys.senior_pm</span>
+          <span className="sys-label">sys.head_of_product</span>
           <span className="hidden md:inline text-xs text-muted-foreground/40 font-mono">— 15yr runtime</span>
         </div>
 
@@ -47,7 +47,7 @@ export function HeroSection() {
             <span className="gradient-text-accent">scale organizations</span>
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground font-body max-w-3xl animate-fade-up opacity-0 stagger-3">
-            Senior Product Manager | Agentic AI, Automation and AI Developer Workflows
+            Head of Product, CRM | Agentic AI, Automation and AI Developer Workflows
           </p>
         </div>
 
@@ -85,7 +85,7 @@ export function HeroSection() {
           </div>
           <div className="widget-body">
             <p className="text-body text-muted-foreground leading-relaxed">
-              AI native Senior Product Manager with 15+ years across enterprise software, healthcare platforms, data platforms and automation. I combine product strategy with hands on technical execution, using Claude Code, agent orchestration, MCP, APIs and automated evaluation to turn ambiguous problems into working software.
+              AI native Head of Product for CRM with 15+ years across enterprise software, healthcare platforms, data platforms and automation. I combine product strategy with hands on technical execution, using Claude Code, agent orchestration, MCP, APIs and automated evaluation to turn ambiguous problems into working software.
             </p>
           </div>
         </div>
